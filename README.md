@@ -1,8 +1,6 @@
 <h1 align="center">Hi 👋, I'm Damien</h1>
 <h3 align="center">A passionate fullstack developer from South Africa</h3>
 
-- 🔭 I’m currently working on **finishing my Honours at Stellenbosch University**
-
 - 📫 How to reach me **damienkatzenberg@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
